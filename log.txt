@@ -1,0 +1,300 @@
+ <RBJetsamProperties| tasklimit=0
+(null)>
+2026-12-13 23:49:59.135 Df runningboardd[2318:802a] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] This process will be managed.
+2026-12-13 23:49:59.135 E  runningboardd[2318:802a] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Memorystatus failed with unexpected error: Operation not permitted (1)
+2026-12-13 23:49:59.135 Df runningboardd[2318:802a] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] is not freezer eligible, disabling freezing.
+2026-12-13 23:49:59.135 E  runningboardd[2318:802a] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Memorystatus failed with unexpected error: Invalid argument (22)
+2026-12-13 23:49:59.135 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Now tracking process: [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]
+2026-12-13 23:49:59.136 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]: running-suspended (role: None) (endowments: (null))
+2026-12-13 23:49:59.136 Df runningboardd[2318:92af] [com.apple.runningboard:general] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] reported to RB as running
+2026-12-13 23:49:59.136 Df SpringBoard[2315:92cd] [com.apple.runningboard:process] Hit the server for a process handle 67593e600002cc4 that resolved to: [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]
+2026-12-13 23:49:59.137 Df SpringBoard[2315:92cd] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-suspended-NotVisible
+2026-12-13 23:49:59.137 Df NexusDefense[10854:92c2] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]
+2026-12-13 23:49:59.138 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Taking assertion for pid 11460" ID:2318-10854-844 target:11460 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"BackgroundAppExtension" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"HandleMessage" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.138 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Assertion 2318-10854-844 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]) will be created as active
+2026-12-13 23:49:59.138 Df runningboardd[2318:92b0] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]: running-active (role: UserInteractiveNonFocal) (endowments: (null))
+2026-12-13 23:49:59.138 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Resuming task.
+2026-12-13 23:49:59.139 Df SpringBoard[2315:92cd] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-NotVisible
+2026-12-13 23:49:59.143 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Set darwin role to: UserInteractiveNonFocal
+2026-12-13 23:49:59.143 E  runningboardd[2318:92af] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Error 1 setting Carplay mode to 0: Operation not permitted
+2026-12-13 23:49:59.144 Df NexusDefense[10854:92c2] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.GPU instance ID: Optional([_EXExtensionInstanceIdentifier: 52356C60-C130-4525-9AAE-795DF90125E9]) pid: 11460.
+2026-12-13 23:49:59.144 Df NexusDefense[10854:92c2] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: E00BAE45-7130-42B1-BB0E-2548BEAD6B22])
+2026-12-13 23:49:59.144 E  NexusDefense[10854:92c2] [com.apple.extensionkit:default] Failed to resolve host network app id to config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: E00BAE45-7130-42B1-BB0E-2548BEAD6B22])
+2026-12-13 23:49:59.144 Df NexusDefense[10854:92bc] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-13 23:49:59.146 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Browser Engine helper assertion targeting pid 11460" ID:2318-10854-845 target:11460 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.browserenginekit" name:"Foreground" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.147 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Assertion 2318-10854-845 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]) will be created as active
+2026-12-13 23:49:59.147 Df NexusDefense[10854:92ab] [com.apple.xpc:connection] [0x1054147b0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-13 23:49:59.148 Df runningboardd[2318:802a] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]: running-active (role: UserInteractiveFocal) (endowments: (null))
+2026-12-13 23:49:59.149 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] Set darwin role to: UserInteractiveFocal
+2026-12-13 23:49:59.150 Df runningboardd[2318:802d] [com.apple.runningboard:ttl] Executing launch request for xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22] (Launching extension com.apple.WebKit.Networking(558E0755-4CEF-4148-AEF6-19D905D14268 for host 10854) from requestor: [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:49:59.150 Df runningboardd[2318:802d] [com.apple.runningboard:job] Creating and launching job for: xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]
+2026-12-13 23:49:59.151 Df runningboardd[2318:802a] [com.apple.runningboard:job_oversize] 'E00BAE45-7130-42B1-BB0E-2548BEAD6B22' Submitting extension overlay (host PID 10854, path /Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/NetworkingExtension.appex/com.apple.WebKit.Networking):
+<dictionary: 0x60000262a0a0> { count = 2, transaction: 0, voucher = 0x0, contents =
+	"XPCService" => <dictionary: 0x600002629380> { count = 12, transaction: 0, voucher = 0x0, contents =
+		"_ManagedBy" => <string: 0x600000c0a310> { length = 22, contents = "com.apple.runningboard" }
+		"RunLoopType" => <string: 0x600000c09320> { length = 9, contents = "NSRunLoop" }
+		"_SandboxProfile" => <string: 0x600000c0a7f0> { length = 27, contents = "com.apple.WebKit.Networking" }
+		"_AdditionalSubServices" => <dictionary: 0x60000262b360> { count = 1, transaction: 0, voucher = 0x0, contents =
+			"apple-extension-service" => <bool: 0x1e6008cd0>: true
+		}
+		"_AdditionalProperties" => <dictionary: 0x600002629f20> { count = 1, transaction: 0, voucher = 0x0, contents =
+			"RunningBoard" => <dictionary: 0x600002629680> { count = 5, transaction: 0, voucher = 0x0, contents =
+				"Managed" => <bool: 0x1e6008cd0>: true
+				"RunningBoardLaunchedIdentity" => <dictionary: 0x60000262b2a0> { count = 6, transaction: 0, voucher = 0x0, contents =
+					"TYPE" => <int64: 0xbc11f72b89409a37>: 4
+					"v" => <data: 0x600001714f40>: { length = 86 bytes, contents = 0x7b226164646974696f6e616c456e7669726f6e6d656e7456... }
+					"h" => <int64: 0xbc11f72b8941c927>: 10854
+					"i" => <string: 0x600000c09110> { length = 27, contents = "com.apple.WebKit.Networking" }
+					"r" => <int64: 0xbc11f72b89409a07>: 2
+					"H" => <dictionary: 0x60000262b120> { count = 2, transaction: 0, voucher = 0x0, contents =
+						"TYPE" => <int64: 0xbc11f72b89409a07>: 2
+						"EAI" => <string: 0x600000c0abe0> { length = 28, contents = "com.oompagoompa.nexusdefense" }
+					}
+				}
+				"Backoff" => <bool: 0x1e6008cd0>: true
+				"RunningBoardLaunched" => <bool: 0x1e6008cd0>: true
+				"LaunchRequestEndpointIdentifiers" => <dictionary: 0x600002629e00> { count = 2, transaction: 0, voucher = 0x0, contents =
+					"com.apple.WebKit.Networking" => <bool: 0x1e6008cd0>: true
+					"com.apple.frontboard.workspace-service" => <string: 0x600000c09da0> { length = 27, contents = "com.apple.WebKit.Networking" }
+				}
+			}
+		}
+		"EnvironmentVariables" => <dictionary: 0x600002629a40> { count = 2, transaction: 0, voucher = 0x0, contents =
+			"EXTENSION_KIT_EXTENSION_TYPE" => <string: 0x600000c0a580> { length = 1, contents = "8" }
+			"BSServiceDomains" => <string: 0x600000c0aca0> { length = 2, contents = "{}" }
+		}
+		"_ProcessType" => <string: 0x600000c0afa0> { length = 3, contents = "App" }
+		"ServiceType" => <string: 0x600000c09620> { length = 11, contents = "Application" }
+		"_AbandonCoalition" => <bool: 0x1e6008cf0>: false
+		"_MultipleInstances" => <bool: 0x1e6008cd0>: true
+		"_ManagedBy_Services" => <array: 0x600000c0bf90> { count = 1, capacity = 8, contents =
+			0: <string: 0x600000c08540> { length = 27, contents = "com.apple.WebKit.Networking" }
+		}
+		"ProgramArguments" => <array: 0x600000c0b660> { count = 1, capacity = 8, contents =
+			0: <string: 0x600000c09ef0> { length = 244, contents = "/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/NetworkingExtension.appex/com.apple.WebKit.Networking" }
+		}
+	}
+	"CFBundlePackageType" => <string: 0x600000c089c0> { length = 4, contents = "XPC!" }
+}
+2026-12-13 23:49:59.246 Df SpringBoard[2315:92cb] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-NotVisible
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x115002000 - GPUProcessProxy::didFinishLaunching:
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x115002000 - GPUProcessProxy::connectionWillOpen:
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115002090 - [PID=11460] ProcessThrottler::didConnectToProcess
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115002090 - [PID=11460] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=2, backgroundActivities=1)
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x1150080b0 - NetworkProcessProxy::sendXPCEndpointToProcess(0x115002000) state = 1 has connection = 1 XPC endpoint message = 0x0
+2026-12-13 23:49:59.285 Df NexusDefense[10854:92c3] [com.apple.WebKit:ProcessSuspension] 0x115009020 - ProcessAssertion::acquireSync Trying to take RBS assertion 'GPUProcess Foreground Assertion' for process with PID=11460
+2026-12-13 23:49:59.286 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Invalidating assertion 2318-10854-845 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]) from originator [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:49:59.286 A  NexusDefense[10854:92bc] (CoreServicesInternal) CFURLCreateBookmarkData
+2026-12-13 23:49:59.286 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Browser Engine helper assertion targeting pid 11460" ID:2318-10854-846 target:11460 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.browserenginekit" name:"Foreground" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.287 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Assertion 2318-10854-846 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]) will be created as active
+2026-12-13 23:49:59.287 Df NexusDefense[10854:92c3] [com.apple.WebKit:ProcessSuspension] 0x115009020 - ProcessAssertion() Successfully granted capability
+2026-12-13 23:49:59.319 Df runningboardd[2318:802d] [com.apple.runningboard:general] Full encoding handle [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462], with data e743aee500002cc6, and pid 11462
+2026-12-13 23:49:59.319 Df runningboardd[2318:802d] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Memory Limits: active 0 inactive 0
+ <RBJetsamProperties| tasklimit=0
+(null)>
+2026-12-13 23:49:59.319 Df runningboardd[2318:802d] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] This process will be managed.
+2026-12-13 23:49:59.319 E  runningboardd[2318:802d] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Memorystatus failed with unexpected error: Operation not permitted (1)
+2026-12-13 23:49:59.319 Df runningboardd[2318:802d] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] is not freezer eligible, disabling freezing.
+2026-12-13 23:49:59.319 E  runningboardd[2318:802d] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Memorystatus failed with unexpected error: Invalid argument (22)
+2026-12-13 23:49:59.319 Df runningboardd[2318:802d] [com.apple.runningboard:ttl] Now tracking process: [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:49:59.320 Df runningboardd[2318:802a] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]: running-suspended (role: None) (endowments: (null))
+2026-12-13 23:49:59.321 Df runningboardd[2318:802d] [com.apple.runningboard:general] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] reported to RB as running
+2026-12-13 23:49:59.321 Df NexusDefense[10854:92c2] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:49:59.321 Df SpringBoard[2315:3746] [com.apple.runningboard:process] Hit the server for a process handle 743aee500002cc6 that resolved to: [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:49:59.321 Df SpringBoard[2315:3746] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-suspended-NotVisible
+2026-12-13 23:49:59.323 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Taking assertion for pid 11462" ID:2318-10854-847 target:11462 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"BackgroundAppExtension" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.extensionkit" name:"HandleMessage" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.323 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Assertion 2318-10854-847 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) will be created as active
+2026-12-13 23:49:59.324 Df runningboardd[2318:802d] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]: running-active (role: UserInteractiveNonFocal) (endowments: (null))
+2026-12-13 23:49:59.324 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Resuming task.
+2026-12-13 23:49:59.324 Df SpringBoard[2315:3746] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:49:59.329 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Set darwin role to: UserInteractiveNonFocal
+2026-12-13 23:49:59.329 E  runningboardd[2318:802a] [com.apple.runningboard:process] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Error 1 setting Carplay mode to 0: Operation not permitted
+2026-12-13 23:49:59.329 Df NexusDefense[10854:92c2] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: E00BAE45-7130-42B1-BB0E-2548BEAD6B22]) pid: 11462.
+2026-12-13 23:49:59.329 Df NexusDefense[10854:92c2] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-13 23:49:59.330 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Browser Engine helper assertion targeting pid 11462" ID:2318-10854-848 target:11462 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.browserenginekit" name:"Foreground" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.330 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Assertion 2318-10854-848 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) will be created as active
+2026-12-13 23:49:59.331 Df NexusDefense[10854:92ab] [com.apple.xpc:connection] [0x10550c770] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-13 23:49:59.331 Df runningboardd[2318:802a] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]: running-active (role: UserInteractiveFocal) (endowments: (null))
+2026-12-13 23:49:59.331 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] Set darwin role to: UserInteractiveFocal
+2026-12-13 23:49:59.336 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x1150014a0 - [PID=11460, throttler=0x115002090] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-13 23:49:59.427 Df SpringBoard[2315:3746] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:49:59.444 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x1150080b0 - NetworkProcessProxy::didFinishLaunching
+2026-12-13 23:49:59.444 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115008140 - [PID=11462] ProcessThrottler::didConnectToProcess
+2026-12-13 23:49:59.444 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115008140 - [PID=11462] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=2, backgroundActivities=3)
+2026-12-13 23:49:59.444 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-13 23:49:59.444 Df NexusDefense[10854:92c2] [com.apple.WebKit:ProcessSuspension] 0x1150090e0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'NetworkProcess Foreground Assertion' for process with PID=11462
+2026-12-13 23:49:59.445 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Invalidating assertion 2318-10854-848 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) from originator [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:49:59.445 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "Browser Engine helper assertion targeting pid 11462" ID:2318-10854-849 target:11462 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.browserenginekit" name:"Foreground" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.445 Df runningboardd[2318:92b0] [com.apple.runningboard:ttl] Assertion 2318-10854-849 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) will be created as active
+2026-12-13 23:49:59.445 Df NexusDefense[10854:92c2] [com.apple.WebKit:ProcessSuspension] 0x1150090e0 - ProcessAssertion() Successfully granted capability
+2026-12-13 23:49:59.446 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x1150080b0 - NetworkProcessProxy::sendXPCEndpointToProcess(0x115000e00) state = 1 has connection = 1 XPC endpoint message = 0x600003d044b0
+2026-12-13 23:49:59.446 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x1150080b0 - NetworkProcessProxy::sendXPCEndpointToProcess(0x115002000) state = 1 has connection = 1 XPC endpoint message = 0x600003d044b0
+2026-12-13 23:49:59.457 Df com.apple.WebKit.Networking[11462:92eb] [com.apple.FileURL:default] kExcludedFromBackupXattrName set on path: /Users/runner/Library/Developer/CoreSimulator/Devices/D422A976-CF58-4921-8A62-A1215DEF4057/data/Containers/Data/Application/91971E95-E27E-453E-9EA7-5864E2B59D93/Library/Caches/com.oompagoompa.nexusdefense/WebKit/NetworkCache/Version 17
+2026-12-13 23:49:59.472 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115003ed0 - [PID=11462, throttler=0x115008140] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-13 23:49:59.496 Df NexusDefense[10854:92c2] [com.apple.xpc:connection] [0x105410ba0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-13 23:49:59.564 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::decidePolicyForNavigationAction: frameID=14, isMainFrame=1, navigationID=16
+2026-12-13 23:49:59.566 A  NexusDefense[10854:92c2] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-13 23:49:59.572 Df NexusDefense[10854:92ab] [com.apple.WebKit:AppSSO] 0x115007f60 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-13 23:49:59.577 A  NexusDefense[10854:92ab] (AppSSO) canPerformAuthorizationWithURL
+2026-12-13 23:49:59.577 A  NexusDefense[10854:92ab] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-13 23:49:59.577 A  NexusDefense[10854:92ab] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-13 23:49:59.577 A  NexusDefense[10854:92ab] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-13 23:49:59.577 Df NexusDefense[10854:92ab] [com.apple.authkit:siwa] Should process URL called
+2026-12-13 23:49:59.577 Df NexusDefense[10854:92ab] [com.apple.authkit:siwa] Fetching native takeover URLs
+2026-12-13 23:49:59.578 Df NexusDefense[10854:92ab] [com.apple.xpc:connection] [0x105412be0] activating connection: mach=true listener=false peer=false name=com.apple.ak.authorizationservices.xpc
+2026-12-13 23:49:59.579 Df akd[2687:308f] [com.apple.authkit:siwa] Daemon service initialized with client: NexusDefense (10854)
+2026-12-13 23:49:59.580 Df NexusDefense[10854:92ab] [com.apple.authkit:siwa] Native takeover URLs fetched
+2026-12-13 23:49:59.580 Df NexusDefense[10854:92ab] [com.apple.authkit:siwa] URL shouldn't be processed
+2026-12-13 23:49:59.580 Df NexusDefense[10854:92ab] [com.apple.AppSSO:SOConfigurationClient] -[SOConfigurationClient init]  on <SOConfigurationClient: 0x600000252cc0>
+2026-12-13 23:49:59.581 Df NexusDefense[10854:92ab] [com.apple.xpc:connection] [0x10530f340] activating connection: mach=true listener=false peer=false name=com.apple.AppSSO.service-xpc
+2026-12-13 23:49:59.581 Df NexusDefense[10854:92ab] [com.apple.AppSSO:SOServiceConnection] <SOServiceConnection: 0x600000252d40>: new XPC connection
+2026-12-13 23:49:59.581 Df NexusDefense[10854:92ab] [com.apple.WebKit:AppSSO] 0x115007f60 - SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-13 23:49:59.581 A  NexusDefense[10854:92ab] (libsystem_containermanager.dylib) container_system_group_path_for_identifier
+2026-12-13 23:49:59.581 Df NexusDefense[10854:92ab] [com.apple.containermanager:xpc] Requesting container lookup; class = 13, identifier = com.apple.nsurlsessiond, group_identifier = systemgroup.com.apple.nsurlstoragedresources, create = 1, temp = 0, euid = 501, uid = 501
+2026-12-13 23:49:59.581 A  NexusDefense[10854:92ab] (libsystem_containermanager.dylib) container_query_t
+2026-12-13 23:49:59.581 Df NexusDefense[10854:92ab] [com.apple.containermanager:xpc] Query; euid = 501, uid = 501, class = 13, identifier = [com.apple.nsurlsessiond](1), flags = 900000003
+2026-12-13 23:49:59.582 Df containermanagerd_system[2370:46bc] [com.apple.containermanager:xpc] [501] command=39, client=<NexusDefense/(null), u=<501/20/501/2/501>, uid=501, pid=10854, sandboxed=0, platform=7 (1/1/0) [(null)], cached, cs cached>, error=(null)
+2026-12-13 23:49:59.582 Df NexusDefense[10854:92ab] [com.apple.containermanager:unspecified] container_query_get_single_result: success
+2026-12-13 23:49:59.582 A  NexusDefense[10854:92ab] (libsystem_containermanager.dylib) container_copy_object
+2026-12-13 23:49:59.582 Df NexusDefense[10854:92ab] [com.apple.containermanager:unspecified] container_system_group_path_for_identifier: success
+2026-12-13 23:49:59.583 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115002000 - GPUProcessProxy is taking a background assertion because a web process is requesting a connection
+2026-12-13 23:49:59.583 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=14, isMainFrame=1, navigationID=16, policyAction=0, safeBrowsingWarning=0, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-13 23:49:59.583 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=14, isMainFrame=1, navigationID=16, policyAction=0
+2026-12-13 23:49:59.583 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSwapping] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::decidePolicyForNavigationAction: keep using process 11459 for navigation, reason=Process has not yet committed any provisional loads
+2026-12-13 23:49:59.583 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x115000e00 - [PID=11459] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-13 23:49:59.585 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] 0x115002000 - GPUProcessProxy::didCreateContextForVisibilityPropagation: webPageProxyID: 10, pagePID: 11, contextID: 499349998
+2026-12-13 23:49:59.585 Df NexusDefense[10854:92ab] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x600002609200> for process with PID=11460
+2026-12-13 23:49:59.586 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460](BERenderingVisibilitySink) from originator [app<com.oompagoompa.nexusdefense((null))>:10854] with description <RBSAssertionDescriptor| "injecting inherited from "UIScene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default" to 11460<BERenderingVisibilitySink>" ID:2318-10854-851 target:11460<BERenderingVisibilitySink> attributes:[
+	<RBSHereditaryGrant| endowmentNamespace:com.apple.boardservices.endpoint-injection UIScene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default>,
+	<RBSHereditaryGrant| endowmentNamespace:com.apple.frontboard.visibility UIScene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default>
+	]>
+2026-12-13 23:49:59.586 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Assertion 2318-10854-851 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460](BERenderingVisibilitySink)) will be created as active
+2026-12-13 23:49:59.586 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]: running-active (role: UserInteractiveFocal) (endowments: {(
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:BERenderingVisibilitySink payload: 14346615290047598671>
+)})
+2026-12-13 23:49:59.587 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460] visiblity is yes
+2026-12-13 23:49:59.587 Df SpringBoard[2315:92cb] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:49:59.587 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::didStartProvisionalLoadForFrame: frameID=14, isMainFrame=1
+2026-12-13 23:49:59.588 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x115000e00 - [PID=11459] WebProcessProxy::didStartProvisionalLoadForMainFrame:
+2026-12-13 23:49:59.602 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::didNavigateWithNavigationDataShared:
+2026-12-13 23:49:59.603 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::didCommitLoadForFrame: frameID=14, isMainFrame=1
+2026-12-13 23:49:59.631 Df NexusDefense[10854:92ab] [com.apple.WebKit:ViewState] 0x106824000 (pageProxyID=10) -[WKWebView _updateVisibleContentRects:] - scroll view state is non-stable, bailing (shouldDeferGeometryUpdates 0, dynamicViewportUpdateMode 0, needsResetViewStateAfterCommitLoadForMainFrame 1, sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-13 23:49:59.636 Df runningboardd[2318:802d] [com.apple.runningboard:connection] Setting client for [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] as ready
+2026-12-13 23:49:59.637 Df com.apple.WebKit.Networking[11462:92fa] [com.apple.runningboard:connection] Identity resolved as xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]
+2026-12-13 23:49:59.638 Df runningboardd[2318:802d] [com.apple.runningboard:ttl] Acquiring assertion targeting [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] from originator [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462] with description <RBSAssertionDescriptor| "Network Process is holding locked files" ID:2318-11462-852 target:11462 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.common" name:"FinishTaskCanSleep" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.638 Df runningboardd[2318:802d] [com.apple.runningboard:ttl] Assertion 2318-11462-852 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) will be created as inactive as start-time-defining assertions exist
+2026-12-13 23:49:59.651 Df SpringBoard[2315:92cb] [com.apple.FrontBoard:ProcessWorkspace] [app<com.oompagoompa.nexusdefense>:10854] Now acquiring workspace assertion with state: ForegroundFocal.
+2026-12-13 23:49:59.651 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Acquiring assertion targeting [app<com.oompagoompa.nexusdefense((null))>:10854] from originator [osservice<com.apple.SpringBoard>:2315] with description <RBSAssertionDescriptor| "FBWorkspace (ForegroundFocal)" ID:2318-2315-853 target:10854 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"Workspace-ForegroundFocal" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.frontboard" name:"Visibility" sourceEnvironment:"(null)">
+	]>
+2026-12-13 23:49:59.651 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Assertion 2318-2315-853 (target:[app<com.oompagoompa.nexusdefense((null))>:10854]) will be created as active
+2026-12-13 23:49:59.653 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for app<com.oompagoompa.nexusdefense((null))>: running-active (role: UserInteractiveFocal) (endowments: {(
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:(null)  0>,
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:UIScene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default payload: 14346615290047598671>
+)})
+2026-12-13 23:49:59.653 Df SpringBoard[2315:92cb] [com.apple.FrontBoard:ProcessWorkspace] [app<com.oompagoompa.nexusdefense>:10854] Dropping launch assertion.
+2026-12-13 23:49:59.653 Df SpringBoard[2315:3746] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:49:59.653 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Invalidating assertion 2318-2315-834 (target:app<com.oompagoompa.nexusdefense((null))>) from originator [osservice<com.apple.SpringBoard>:2315]
+2026-12-13 23:49:59.659 A  NexusDefense[10854:92bc] (RunningBoardServices) didChangeInheritances
+2026-12-13 23:49:59.793 Df SpringBoard[2315:92b1] [com.apple.UserNotifications:RemoteNotifications] [com.oompagoompa.nexusdefense] Ignore becoming foreground for application without push registration
+2026-12-13 23:49:59.888 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for app<com.oompagoompa.nexusdefense((null))>: running-active (role: UserInteractiveFocal) (endowments: {(
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:(null)  0>,
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:UIScene:com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default payload: 14346615290047598671>
+)})
+2026-12-13 23:49:59.896 A  NexusDefense[10854:92c2] (RunningBoardServices) didChangeInheritances
+2026-12-13 23:49:59.897 Df SpringBoard[2315:92b1] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:49:59.906 Df locationd[2339:8b84] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:50:00.008 Df mediaremoted[2322:753e] [com.apple.runningboard:process] Hit the server for a process handle 170783df00002cc3 that resolved to: [xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060]:11459]
+2026-12-13 23:50:00.009 Df mediaremoted[2322:753e] [com.apple.runningboard:monitor] Received state update for 11459 (xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060], running-active-NotVisible
+2026-12-13 23:50:00.009 Df mediaremoted[2322:753e] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:50:00.015 Df locationd[2339:8d04] [com.apple.runningboard:process] Hit the server for a process handle 170783df00002cc3 that resolved to: [xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060]:11459]
+2026-12-13 23:50:00.016 Df mediaremoted[2322:9310] [com.apple.runningboard:process] Hit the server for a process handle 743aee500002cc6 that resolved to: [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:50:00.017 Df locationd[2339:8d04] [com.apple.runningboard:process] Hit the server for a process handle 743aee500002cc6 that resolved to: [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:50:00.019 Df runningboardd[2318:802b] [com.apple.runningboard:ttl] Invalidating assertion 2318-10854-840 (target:[xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060]:11459]) from originator [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:50:00.023 Df mediaremoted[2322:9310] [com.apple.runningboard:process] Hit the server for a process handle 67593e600002cc4 that resolved to: [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]
+2026-12-13 23:50:00.024 Df mediaremoted[2322:9310] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:50:00.024 Df mediaremoted[2322:9310] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:50:00.024 Df mediaremoted[2322:9310] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:50:00.025 Df locationd[2339:8d04] [com.apple.runningboard:process] Hit the server for a process handle 67593e600002cc4 that resolved to: [xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]
+2026-12-13 23:50:00.026 Df locationd[2339:8d04] [com.apple.runningboard:monitor] Received state update for 11459 (xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060], running-active-NotVisible
+2026-12-13 23:50:00.026 Df locationd[2339:8d04] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:50:00.026 Df locationd[2339:8d04] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:50:00.026 Df locationd[2339:8d04] [com.apple.runningboard:monitor] Received state update for 10854 (app<com.oompagoompa.nexusdefense((null))>, running-active-Visible
+2026-12-13 23:50:00.089 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::didFinishDocumentLoadForFrame: frameID=14, isMainFrame=1
+2026-12-13 23:50:00.108 Df NexusDefense[10854:92ab] [com.apple.WebKit:Loading] 0x10680a218 - [pageProxyID=10, webPageID=11, PID=11459] WebPageProxy::didFinishLoadForFrame: frameID=14, isMainFrame=1
+2026-12-13 23:50:00.108 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115004770 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-13 23:50:00.108 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x1150032a0 - [PID=11459, throttler=0x115000e90] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Client navigation'
+2026-12-13 23:50:00.129 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060]: running-active (role: UserInteractiveFocal) (endowments: (null))
+2026-12-13 23:50:00.129 Df SpringBoard[2315:92b1] [com.apple.runningboard:monitor] Received state update for 11459 (xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060], running-active-NotVisible
+2026-12-13 23:50:00.130 Df locationd[2339:8d03] [com.apple.runningboard:monitor] Received state update for 11459 (xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060], running-active-NotVisible
+2026-12-13 23:50:00.130 Df mediaremoted[2322:753e] [com.apple.runningboard:monitor] Received state update for 11459 (xpcservice<com.apple.WebKit.WebContent([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 71395982}[uuid:7E808E6F-B961-47D8-AB5E-5A0F93EDB060], running-active-NotVisible
+2026-12-13 23:50:00.196 Df runningboardd[2318:802a] [com.apple.runningboard:ttl] Invalidating assertion 2318-10854-844 (target:[xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]:11460]) from originator [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:50:00.304 Df runningboardd[2318:92af] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9]: running-active (role: UserInteractiveFocal) (endowments: {(
+    <RBSProcessEndowmentInfo| namespace:com.apple.frontboard.visibility env:BERenderingVisibilitySink payload: 14346615290047598671>
+)})
+2026-12-13 23:50:00.305 Df SpringBoard[2315:8b80] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:50:00.306 Df mediaremoted[2322:9310] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:50:00.306 Df locationd[2339:8d03] [com.apple.runningboard:monitor] Received state update for 11460 (xpcservice<com.apple.WebKit.GPU([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 223737757}[uuid:52356C60-C130-4525-9AAE-795DF90125E9], running-active-Visible
+2026-12-13 23:50:00.379 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Invalidating assertion 2318-10854-847 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) from originator [app<com.oompagoompa.nexusdefense((null))>:10854]
+2026-12-13 23:50:00.489 Df runningboardd[2318:802a] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]: running-active (role: UserInteractiveFocal) (endowments: (null))
+2026-12-13 23:50:00.489 Df SpringBoard[2315:92b1] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:50:00.493 Df locationd[2339:8037] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:50:00.505 Df mediaremoted[2322:930e] [com.apple.runningboard:monitor] Received state update for 11462 (xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22], running-active-NotVisible
+2026-12-13 23:50:00.654 Df NexusDefense[10854:92ab] [com.apple.WebKit:ViewState] 0x106824000 (pageProxyID=10) -[WKWebView _didCommitLayerTree:] - received a commit (2) while deferring visible content rect updates (dynamicViewportUpdateMode 0, needsResetViewStateAfterCommitLoadForMainFrame 1 (wants commit 2), sizeChangedSinceLastVisibleContentRectUpdate 0, [_scrollView isZoomBouncing] 0, currentlyAdjustingScrollViewInsetsForKeyboard 0)
+2026-12-13 23:50:00.655 Df NexusDefense[10854:92ab] [com.apple.WebKit:ViewState] 0x106824000 (pageProxyID=10) -[WKWebView _updateVisibleContentRects:] - performing first visible content rect update after deferring updates
+2026-12-13 23:50:01.075 Df runningboardd[2318:92af] [com.apple.runningboard:ttl] Invalidating assertion 2318-11462-852 (target:[xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]) from originator [xpcservice<com.apple.WebKit.Networking([app<com.oompagoompa.nexusdefense((null))>:10854])>{vt hash: 114736818}[uuid:E00BAE45-7130-42B1-BB0E-2548BEAD6B22]:11462]
+2026-12-13 23:50:01.158 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115001410 - [PID=11459, throttler=0x115000e90] ProcessThrottler::Activity::Activity: Starting foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-13 23:50:01.165 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115001410 - [PID=11459, throttler=0x115000e90] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'WebPageProxy::runJavaScriptInFrameInScriptWorld'
+2026-12-13 23:50:01.213 Df NexusDefense[10854:92ab] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::requestHideAndExitFullscreen(E388FBA4)
+2026-12-13 23:50:01.293 Df NexusDefense[10854:92ab] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10550a5a0> (07909047-4BB7-4E70-915A-7C6AB0807C94) Scene updated orientation preferences: ( Pu Ll Lr ) -> ( Pu )
+2026-12-13 23:50:01.295 Df NexusDefense[10854:92ab] [com.apple.UIKit:UIFocusSystemSceneComponent] Override focusSystemState: (ENABLED) for reason(s): {(
+    "<_UIAlertControllerPhoneTVMacView 0x10582ca00>"
+)}
+2026-12-13 23:50:01.295 Df NexusDefense[10854:92ab] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10550a5a0> (07909047-4BB7-4E70-915A-7C6AB0807C94)
+2026-12-13 23:50:01.428 Df NexusDefense[10854:92ab] [com.apple.UIKit:UIAlertControllerStackManager] _willShowAlertController: <UIAlertController: 0x106822000>
+2026-12-13 23:50:01.428 Df NexusDefense[10854:92ab] [com.apple.UIKit:UIAlertControllerStackManager] _addAlertControllerToStack: Adding Alert to stack : <UIAlertController: 0x106822000>
+2026-12-13 23:50:01.428 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] Reloading input views for: <UIAlertController: 0x106822000; > force: 0
+2026-12-13 23:50:01.434 Df NexusDefense[10854:92ab] [com.apple.UIKit:InputWindowController] Change from input view set: (null)
+2026-12-13 23:50:01.434 Df NexusDefense[10854:92ab] [com.apple.UIKit:InputWindowController] Change to input view set: (null)
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _reloadInputViewsForKeyWindowSceneResponder: 1 force: 0, fromBecomeFirstResponder: 1 (automaticKeyboard: 1, reloadIdentifier: A0CD1314-DE13-40A3-ACAB-5D2379E83255)
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder: <UIAlertController: 0x106822000; >, automaticKeyboard: 1, force: 0
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, found custom inputView: <(null): 0x0>, customInputViewController: <(null): 0x0>
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, found inputAccessoryView: <(null): 0x0>
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, responderRequiresKeyboard 0 (automaticKeyboardEnabled: 1, activeInstance: <(null): 0x0>, self.isOnScreen: 0, requiresKBWhenFirstResponder: 0)
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, useKeyboard 0 (allowsSystemInputView: 1, !inputView <(null): 0x0>, responderRequiresKeyboard 0)
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, configuring _responderWithoutAutomaticAppearanceEnabled: <(null): 0x0> (_automaticAppearEnabled: 1)
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, needsIVPlaceholder: 0, needsIAVPlaceholder: 0, needsInputSetWithPlaceholder: 0
+2026-12-13 23:50:01.437 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder returning: <<UIInputViewSet: 0x600003500e70>; (empty)>
+2026-12-13 23:50:01.438 Df NexusDefense[10854:92ab] [com.apple.UIKit:UIPeripheralHost] endPlacementForInputViewSet: <<UIInputViewSet: 0x600003500e70>; (empty)> windowScene: <UIWindowScene: 0x10550a5a0; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: 07909047-4BB7-4E70-915A-7C6AB0807C94; activationState: UISceneActivationStateForegroundActive>
+2026-12-13 23:50:01.439 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardArbiterClientLog] -[_UIRemoteKeyboards prepareToMoveKeyboard:withIAV:isIAVRelevant:showing:notifyRemote:forScene:] position: {{0, 0}, {0, 0}} visible: 0; notifyRemote: 1; isMinimized: NO
+2026-12-13 23:50:01.439 Df NexusDefense[10854:92ab] [com.apple.UIKit:KeyboardVisualMode] Show keyboard with visual mode windowed (0)
+2026-12-13 23:50:01.457 Df SpringBoard[2315:2a17] [com.apple.SpringBoard:AlertItems] Setting visible modal alert count for [com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default] to 1
+2026-12-13 23:50:01.457 Df SpringBoard[2315:2a17] [com.apple.SpringBoard:AlertItems] Adding modal alert presenter for com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default
+2026-12-13 23:50:01.458 Df backboardd[2336:7839] [com.apple.BackBoard:TouchEvents] new scene host settings: contextID:4F5613DA <sceneID:com.oompagoompa.nexusdefense-default> unspecified -> foreground
+2026-12-13 23:50:01.872 Df NexusDefense[10854:92ab] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10550a5a0> (07909047-4BB7-4E70-915A-7C6AB0807C94) Scene updated orientation preferences: ( Pu ) -> ( Pu Ll Lr )
+2026-12-13 23:50:02.006 Df SpringBoard[2315:2ac3] [com.apple.launchservices:progress] #LSInstallProgressList add subscriber: <_NSProgressSubscriber: 0x600000ccaf40> publishingString: com.oompagoompa.nexusdefense
+2026-12-13 23:50:02.006 Df SpringBoard[2315:2ac3] [com.apple.launchservices:progress] Subscribing to progress for app com.oompagoompa.nexusdefense,
+2026-12-13 23:50:03.110 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x115004770 NavigationState is releasing background process assertion because a page load completed
+2026-12-13 23:50:03.110 Df NexusDefense[10854:92ab] [com.apple.WebKit:ProcessSuspension] 0x1150032d0 - [PID=11459, throttler=0x115000e90] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-13 23:50:03.844 E  SpringBoard[2315:2ac3] [com.apple.UIKit:KeyboardArbiter] [<_UIKeyboardArbiterClientHandle: 0x6000039b5790; [app<com.oompagoompa.nexusdefense((null))>:10854] <<UIKBArbiterClientFocusContext: 0x600000371160; contextID = 4f210104; sceneIdentity = com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.oompagoompa.nexusdefense-default >>; hosting PIDs {(
+)}; level 0.000000; active NO [wants NO]; suppression 0; iav 0.000000; on screen NO; isAcquiringFocus: YES>] Acquiring focus timer elapsed, clearing acquiring focus state
+2026-12-13 23:50:27.429 Df log[12117:0] [com.apple.log:] log run noninteractively, parent: 2255 (launchd_sim), args: 'log' 'show' '--last' '15m' '--style' 'compact' '--predicate' 'process == "NexusDefense" OR eventMessage CONTAINS[c] "nexusdefense"'
