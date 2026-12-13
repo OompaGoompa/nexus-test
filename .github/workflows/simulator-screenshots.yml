@@ -41,7 +41,11 @@ jobs:
           shot () {
             name=$1; wait=$2; shift 2
             xcrun simctl terminate "$DEVICE" $APP 2>/dev/null || true
-            xcrun simctl launch "$DEVICE" $APP "$@"
+            sleep 3
+            for try in 1 2 3; do
+              xcrun simctl launch "$DEVICE" $APP "$@" && break
+              echo "Launch failed for $name (try $try), waiting"; sleep 5
+            done
             sleep "$wait"
             xcrun simctl io "$DEVICE" screenshot "shots/$name.png"
           }
@@ -56,8 +60,10 @@ jobs:
           xcrun simctl spawn "$DEVICE" log show --last 5m --predicate 'process == "NexusDefense"' --style compact 2>/dev/null | grep -iE "NexusDefense page|error|fault|crash" | head -60 > shots/log.txt || true
           cat shots/log.txt
       - name: Publish screenshots to the ci-screenshots branch
+        if: always()
         run: |
-          sips -Z 1100 shots/*.png >/dev/null
+          ls shots
+          sips -Z 1100 shots/*.png >/dev/null || true
           cd shots
           git init -q
           git checkout -q -b ci-screenshots
