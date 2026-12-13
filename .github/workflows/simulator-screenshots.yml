@@ -1,0 +1,68 @@
+name: Simulator screenshots
+# Builds a debug app for the simulator, plays a few steps of the game through
+# debug-only launch arguments, and pushes the screenshots to the ci-screenshots branch.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  screenshots:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: brew install xcodegen
+      - run: xcodegen generate
+      - name: Build for simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project NexusDefense.xcodeproj -scheme NexusDefense -configuration Debug \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build.log | grep -E "error:|BUILD (SUCCEEDED|FAILED)" || true
+          grep -q "BUILD SUCCEEDED" build.log || { grep -E "error:" build.log | head -50; exit 1; }
+      - name: Boot simulator and capture
+        run: |
+          DEVICE=$(xcrun simctl list devices available -j | python3 -c "
+          import json,sys
+          d=json.load(sys.stdin)['devices']
+          devs=[x for k,v in d.items() if 'iOS' in k for x in v]
+          for want in ('iPhone 16 Pro Max','iPhone 15 Pro Max','iPhone 16 Pro','iPhone 16'):
+              m=[x for x in devs if x['name']==want]
+              if m: print(m[0]['udid']); break
+          ")
+          echo "Device $DEVICE"
+          xcrun simctl boot "$DEVICE"
+          xcrun simctl bootstatus "$DEVICE" -b
+          xcrun simctl install "$DEVICE" build/Build/Products/Debug-iphonesimulator/NexusDefense.app
+          APP=com.oompagoompa.nexusdefense
+          mkdir -p shots
+          shot () {
+            name=$1; wait=$2; shift 2
+            xcrun simctl terminate "$DEVICE" $APP 2>/dev/null || true
+            xcrun simctl launch "$DEVICE" $APP "$@"
+            sleep "$wait"
+            xcrun simctl io "$DEVICE" screenshot "shots/$name.png"
+          }
+          PAUSE='await new Promise(r=>setTimeout(r,600));'
+          shot 01-first-launch 8
+          shot 02-towers-placed 10 -runJS "document.querySelectorAll('[data-champion]')[0].click();$PAUSE document.querySelector('[data-pad=\"0\"]').click();$PAUSE document.querySelectorAll('[data-champion]')[1].click();$PAUSE document.querySelector('[data-pad=\"1\"]').click();$PAUSE window.scrollTo(0,0);"
+          shot 03-wave-running 16 -runJS "document.getElementById('waveButton').click(); window.scrollTo(0,0);"
+          shot 04-relaunch-keeps-progress 8
+          shot 05-scrolled-panel 9 -runJS "window.scrollTo(0, document.body.scrollHeight);"
+          shot 06-help 9 -runJS "document.getElementById('helpButton').click();"
+          shot 07-confirm-dialog 9 -runJS "setTimeout(()=>document.getElementById('restartButton').click(),50);"
+          xcrun simctl spawn "$DEVICE" log show --last 5m --predicate 'process == "NexusDefense"' --style compact 2>/dev/null | grep -iE "NexusDefense page|error|fault|crash" | head -60 > shots/log.txt || true
+          cat shots/log.txt
+      - name: Publish screenshots to the ci-screenshots branch
+        run: |
+          sips -Z 1100 shots/*.png >/dev/null
+          cd shots
+          git init -q
+          git checkout -q -b ci-screenshots
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A
+          git commit -qm "Screenshots for ${{ github.sha }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ci-screenshots
