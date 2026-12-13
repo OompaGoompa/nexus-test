@@ -3,6 +3,9 @@ name: Build unsigned IPA
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - README.md
+      - .github/workflows/simulator-screenshots.yml
   workflow_dispatch:
 
 permissions:
