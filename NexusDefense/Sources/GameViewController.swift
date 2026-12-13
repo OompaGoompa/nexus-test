@@ -90,8 +90,10 @@ final class GameViewController: UIViewController {
         #if DEBUG
         guard let script = UserDefaults.standard.string(forKey: "runJS"), !script.isEmpty else { return }
         DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in
-            self?.webView.callAsyncJavaScript(script, arguments: [:], in: nil, in: .page) { result in
-                if case .failure(let error) = result { NSLog("NexusDefense debug script failed: \(error)") }
+            // evaluateJavaScript is plain Objective-C API, so this needs no Swift WebKit overlay.
+            let wrapped = "(async () => { try { \(script) } catch (e) { console.error('debug script: ' + e); } })(); true;"
+            self?.webView.evaluateJavaScript(wrapped) { _, error in
+                if let error { NSLog("NexusDefense debug script failed: \(error)") }
             }
         }
         #endif
